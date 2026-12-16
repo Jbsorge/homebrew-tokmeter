@@ -1,6 +1,6 @@
 cask "tokmeter" do
-  version "0.2.7"
-  sha256 "462ab7ff6cc8a3a09319272f264ffabf98bc9af870143c38bfd008c080395ad7"
+  version "0.2.8"
+  sha256 "6d0598cf459f88dd43865f3001420c3b6ed826c0a5bf9db4c31454e15fdbe480"
 
   url "https://github.com/Jbsorge/TokMeter-app/releases/download/v#{version}/TokMeter.dmg"
   name "TokMeter"
